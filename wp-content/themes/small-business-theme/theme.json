@@ -1,0 +1,34 @@
+{
+  "version": 2,
+  "settings": {
+    "color": {
+      "palette": [
+        { "name": "Tech Blue", "slug": "tech-blue", "color": "#29AEDF" },
+        { "name": "Tech Blue Dark", "slug": "tech-blue-dark", "color": "#0E6FAF" },
+        { "name": "AI Orange", "slug": "ai-orange", "color": "#E0951D" },
+        { "name": "AI Orange Light", "slug": "ai-orange-light", "color": "#FFB347" },
+        { "name": "Silver", "slug": "silver", "color": "#C9CED6" },
+        { "name": "Background Dark", "slug": "background-dark", "color": "#0F172A" },
+        { "name": "Text Light", "slug": "text-light", "color": "#F8FAFC" }
+      ]
+    },
+    "typography": {
+      "fontFamilies": [
+        {
+          "fontFamily": "system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Arial, sans-serif",
+          "name": "System",
+          "slug": "system"
+        }
+      ]
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "var(--wp--preset--color--background-dark)",
+      "text": "var(--wp--preset--color--text-light)"
+    },
+    "typography": {
+      "fontFamily": "var(--wp--preset--font-family--system)"
+    }
+  }
+}

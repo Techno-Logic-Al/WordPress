@@ -1,0 +1,107 @@
+[
+  {
+    "id": "prsec001",
+    "elType": "container",
+    "isInner": false,
+    "isLocked": false,
+    "settings": {
+      "content_width": "full",
+      "css_classes": "tl-section tl-section--tight tl-shell"
+    },
+    "elements": [
+      {
+        "id": "prsec002",
+        "elType": "widget",
+        "isInner": false,
+        "isLocked": false,
+        "widgetType": "html",
+        "settings": {
+          "html": "<p class='tl-kicker'>Projects</p>"
+        },
+        "elements": []
+      },
+      {
+        "id": "prsec003",
+        "elType": "widget",
+        "isInner": false,
+        "isLocked": false,
+        "widgetType": "heading",
+        "settings": {
+          "title": "Selected work built for visibility, clarity, and conversion.",
+          "header_size": "h1",
+          "size": "xxl",
+          "css_classes": "tl-heading"
+        },
+        "elements": []
+      },
+      {
+        "id": "prsec004",
+        "elType": "widget",
+        "isInner": false,
+        "isLocked": false,
+        "widgetType": "text-editor",
+        "settings": {
+          "editor": "<p class='tl-lead'>Each project below includes practical outcomes, delivery approach, and implementation details across Web, App, and E-commerce categories.</p>"
+        },
+        "elements": []
+      }
+    ]
+  },
+  {
+    "id": "prsec010",
+    "elType": "container",
+    "isInner": false,
+    "isLocked": false,
+    "settings": {
+      "content_width": "full",
+      "css_classes": "tl-section tl-section--alt tl-shell"
+    },
+    "elements": [
+      {
+        "id": "prsec011",
+        "elType": "widget",
+        "isInner": false,
+        "isLocked": false,
+        "widgetType": "text-editor",
+        "settings": {
+          "editor": "<p class='tl-muted'>Use the project-type filters to jump between Web, App, and E-commerce examples.</p>"
+        },
+        "elements": []
+      },
+      {
+        "id": "prsec012",
+        "elType": "widget",
+        "isInner": false,
+        "isLocked": false,
+        "widgetType": "shortcode",
+        "settings": {
+          "shortcode": "[sb_projects]"
+        },
+        "elements": []
+      }
+    ]
+  },
+  {
+    "id": "prsec020",
+    "elType": "container",
+    "isInner": false,
+    "isLocked": false,
+    "settings": {
+      "content_width": "full",
+      "css_classes": "tl-band"
+    },
+    "elements": [
+      {
+        "id": "prsec021",
+        "elType": "widget",
+        "isInner": false,
+        "isLocked": false,
+        "widgetType": "html",
+        "settings": {
+          "html": "<div class='tl-band__inner'><p><strong>Have a similar brief in mind?</strong> I can design and build a custom solution around your goals.</p><a class='tl-btn tl-btn--ghost' href='/contact/'>Start your project</a></div>"
+        },
+        "elements": []
+      }
+    ]
+  }
+]

@@ -1,0 +1,275 @@
+[
+  {
+    "id": "hmhero01",
+    "elType": "container",
+    "isInner": false,
+    "isLocked": false,
+    "settings": {
+      "content_width": "full",
+      "css_classes": "tl-section tl-hero-stage"
+    },
+    "elements": [
+      {
+        "id": "hmhero02",
+        "elType": "widget",
+        "isInner": false,
+        "isLocked": false,
+        "widgetType": "html",
+        "settings": {
+          "html": "<section class='tl-hero-video' aria-label='Techno-Logic-Al Web Studio showreel'><video class='tl-hero-video__media' autoplay loop playsinline preload='auto'><source src='/wp-content/themes/small-business-theme/assets/media/hero-loop.mp4' type='video/mp4'></video><div class='tl-hero-video__controls'><button class='tl-hero-video__play' type='button' aria-pressed='true' aria-label='Pause video'>⏸</button><button class='tl-hero-video__sound' type='button' aria-pressed='false' aria-label='Enable video sound'>🔊</button></div></section>"
+        },
+        "elements": []
+      }
+    ]
+  },
+  {
+    "id": "hmintro1",
+    "elType": "container",
+    "isInner": false,
+    "isLocked": false,
+    "settings": {
+      "content_width": "full",
+      "css_classes": "tl-section tl-section--tight tl-shell"
+    },
+    "elements": [
+      {
+        "id": "hmintro2",
+        "elType": "widget",
+        "isInner": false,
+        "isLocked": false,
+        "widgetType": "heading",
+        "settings": {
+          "title": "Creative websites built to win trust and enquiries.",
+          "header_size": "h1",
+          "size": "xxl",
+          "css_classes": "tl-heading"
+        },
+        "elements": []
+      },
+      {
+        "id": "hmintro3",
+        "elType": "widget",
+        "isInner": false,
+        "isLocked": false,
+        "widgetType": "text-editor",
+        "settings": {
+          "editor": "<p class='tl-lead'>Techno-Logic-Al Web Studio blends modern design, clean engineering, and practical SEO so small businesses can stand out with confidence.</p>"
+        },
+        "elements": []
+      },
+      {
+        "id": "hmintro4",
+        "elType": "widget",
+        "isInner": false,
+        "isLocked": false,
+        "widgetType": "html",
+        "settings": {
+          "html": "<div class='tl-cta-row'><a class='tl-btn' href='/projects/'>Explore project work</a><a class='tl-btn tl-btn--ghost' href='/contact/'>Start a project conversation</a></div>"
+        },
+        "elements": []
+      }
+    ]
+  },
+  {
+    "id": "hmsplit1",
+    "elType": "container",
+    "isInner": false,
+    "isLocked": false,
+    "settings": {
+      "content_width": "full",
+      "css_classes": "tl-section tl-section--alt tl-shell tl-split"
+    },
+    "elements": [
+      {
+        "id": "hmsplit2",
+        "elType": "container",
+        "isInner": true,
+        "isLocked": false,
+        "settings": {},
+        "elements": [
+          {
+            "id": "hmsplit3",
+            "elType": "widget",
+            "isInner": false,
+            "isLocked": false,
+            "widgetType": "html",
+            "settings": {
+              "html": "<p class='tl-kicker'>What You Get</p>"
+            },
+            "elements": []
+          },
+          {
+            "id": "hmsplit4",
+            "elType": "widget",
+            "isInner": false,
+            "isLocked": false,
+            "widgetType": "heading",
+            "settings": {
+              "title": "A conversion-focused structure, not just a visual refresh.",
+              "header_size": "h2",
+              "size": "xl",
+              "css_classes": "tl-subheading"
+            },
+            "elements": []
+          },
+          {
+            "id": "hmsplit5",
+            "elType": "widget",
+            "isInner": false,
+            "isLocked": false,
+            "widgetType": "text-editor",
+            "settings": {
+              "editor": "<p>Every build is mapped to business outcomes: clear positioning, clean user journeys, and strong call-to-action rhythm across every key page.</p>"
+            },
+            "elements": []
+          },
+          {
+            "id": "hmsplit6",
+            "elType": "widget",
+            "isInner": false,
+            "isLocked": false,
+            "widgetType": "html",
+            "settings": {
+              "html": "<ul class='tl-chip-list'><li class='tl-chip'>Custom WordPress theme</li><li class='tl-chip'>Elementor editing workflow</li><li class='tl-chip'>Technical SEO foundations</li><li class='tl-chip'>Accessibility-conscious design</li></ul>"
+            },
+            "elements": []
+          }
+        ]
+      },
+      {
+        "id": "hmsplit7",
+        "elType": "container",
+        "isInner": true,
+        "isLocked": false,
+        "settings": {
+          "css_classes": "tl-stat-grid"
+        },
+        "elements": [
+          {
+            "id": "hmsplit8",
+            "elType": "widget",
+            "isInner": false,
+            "isLocked": false,
+            "widgetType": "html",
+            "settings": {
+              "html": "<article class='tl-stat'><span class='tl-stat__value'>5+ core pages</span><span class='tl-stat__label'>Structured for conversion</span></article>"
+            },
+            "elements": []
+          },
+          {
+            "id": "hmsplit9",
+            "elType": "widget",
+            "isInner": false,
+            "isLocked": false,
+            "widgetType": "html",
+            "settings": {
+              "html": "<article class='tl-stat'><span class='tl-stat__value'>6 sample projects</span><span class='tl-stat__label'>Portfolio-ready case studies</span></article>"
+            },
+            "elements": []
+          },
+          {
+            "id": "hmsplt10",
+            "elType": "widget",
+            "isInner": false,
+            "isLocked": false,
+            "widgetType": "html",
+            "settings": {
+              "html": "<article class='tl-stat'><span class='tl-stat__value'>SEO + schema</span><span class='tl-stat__label'>Ready for indexing and sharing</span></article>"
+            },
+            "elements": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hmfeat01",
+    "elType": "container",
+    "isInner": false,
+    "isLocked": false,
+    "settings": {
+      "content_width": "full",
+      "css_classes": "tl-section tl-shell"
+    },
+    "elements": [
+      {
+        "id": "hmfeat02",
+        "elType": "widget",
+        "isInner": false,
+        "isLocked": false,
+        "widgetType": "html",
+        "settings": {
+          "html": "<p class='tl-kicker'>Core Delivery Areas</p><h2 class='tl-subheading'>Portfolio-grade structure across content, UX, and technical setup.</h2>"
+        },
+        "elements": []
+      },
+      {
+        "id": "hmfeat03",
+        "elType": "container",
+        "isInner": true,
+        "isLocked": false,
+        "settings": {
+          "css_classes": "tl-cards"
+        },
+        "elements": [
+          {
+            "id": "hmfeat04",
+            "elType": "widget",
+            "isInner": false,
+            "isLocked": false,
+            "widgetType": "html",
+            "settings": {
+              "html": "<article class='tl-card'><h3>Brand-forward visual direction</h3><p>Layouts use high-contrast typography, clean spacing systems, and directional CTAs to showcase capability fast.</p></article>"
+            },
+            "elements": []
+          },
+          {
+            "id": "hmfeat05",
+            "elType": "widget",
+            "isInner": false,
+            "isLocked": false,
+            "widgetType": "html",
+            "settings": {
+              "html": "<article class='tl-card'><h3>Technical foundations</h3><p>Custom theme architecture, CPT-driven project content, and maintainable page structures support long-term iteration.</p></article>"
+            },
+            "elements": []
+          },
+          {
+            "id": "hmfeat06",
+            "elType": "widget",
+            "isInner": false,
+            "isLocked": false,
+            "widgetType": "html",
+            "settings": {
+              "html": "<article class='tl-card'><h3>Growth-ready execution</h3><p>Metadata, schema output, and performant media handling establish the baseline for organic discovery and lead capture.</p></article>"
+            },
+            "elements": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hmband01",
+    "elType": "container",
+    "isInner": false,
+    "isLocked": false,
+    "settings": {
+      "content_width": "full",
+      "css_classes": "tl-band"
+    },
+    "elements": [
+      {
+        "id": "hmband02",
+        "elType": "widget",
+        "isInner": false,
+        "isLocked": false,
+        "widgetType": "html",
+        "settings": {
+          "html": "<div class='tl-band__inner'><p><strong>Need a serious website for your portfolio or business?</strong> Let&rsquo;s plan a build that is both creative and conversion-focused.</p><a class='tl-btn' href='/contact/'>Book a consultation</a></div>"
+        },
+        "elements": []
+      }
+    ]
+  }
+]

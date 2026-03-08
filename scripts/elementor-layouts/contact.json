@@ -1,0 +1,145 @@
+[
+  {
+    "id": "ctsec001",
+    "elType": "container",
+    "isInner": false,
+    "isLocked": false,
+    "settings": {
+      "content_width": "full",
+      "css_classes": "tl-section tl-section--tight tl-shell"
+    },
+    "elements": [
+      {
+        "id": "ctsec002",
+        "elType": "widget",
+        "isInner": false,
+        "isLocked": false,
+        "widgetType": "html",
+        "settings": {
+          "html": "<p class='tl-kicker'>Contact</p>"
+        },
+        "elements": []
+      },
+      {
+        "id": "ctsec003",
+        "elType": "widget",
+        "isInner": false,
+        "isLocked": false,
+        "widgetType": "heading",
+        "settings": {
+          "title": "Let&rsquo;s build something that looks sharp and performs.",
+          "header_size": "h1",
+          "size": "xxl",
+          "css_classes": "tl-heading"
+        },
+        "elements": []
+      },
+      {
+        "id": "ctsec004",
+        "elType": "widget",
+        "isInner": false,
+        "isLocked": false,
+        "widgetType": "text-editor",
+        "settings": {
+          "editor": "<p class='tl-lead'>Share your goals, timeline, and current site challenges. I will reply with the most practical next steps.</p>"
+        },
+        "elements": []
+      }
+    ]
+  },
+  {
+    "id": "ctsec010",
+    "elType": "container",
+    "isInner": false,
+    "isLocked": false,
+    "settings": {
+      "content_width": "full",
+      "css_classes": "tl-section tl-section--alt tl-shell tl-contact-grid"
+    },
+    "elements": [
+      {
+        "id": "ctsec011",
+        "elType": "container",
+        "isInner": true,
+        "isLocked": false,
+        "settings": {
+          "css_classes": "tl-contact-panel"
+        },
+        "elements": [
+          {
+            "id": "ctsec012",
+            "elType": "widget",
+            "isInner": false,
+            "isLocked": false,
+            "widgetType": "heading",
+            "settings": {
+              "title": "Direct details",
+              "header_size": "h2",
+              "size": "xl",
+              "css_classes": "tl-subheading"
+            },
+            "elements": []
+          },
+          {
+            "id": "ctsec013",
+            "elType": "widget",
+            "isInner": false,
+            "isLocked": false,
+            "widgetType": "text-editor",
+            "settings": {
+              "editor": "<ul class='tl-contact-list'><li><strong>Email:</strong> <a href='mailto:alastairgrandison@rocketmail.com'>alastairgrandison@rocketmail.com</a></li><li><strong>Phone:</strong> <a href='tel:+447941233159'>07941 233159</a></li><li><strong>Address:</strong> 11 Brandon Road, Weeting, Brandon, Suffolk IP27 0FA</li></ul><hr class='tl-divider'><h3>Profiles</h3><ul class='tl-social-list'><li><a href='https://github.com/Techno-Logic-Al' target='_blank' rel='noopener noreferrer'>github.com/Techno-Logic-Al</a></li><li><a href='https://linkedin.com/in/alastair-grandison' target='_blank' rel='noopener noreferrer'>linkedin.com/in/alastair-grandison</a></li></ul>"
+            },
+            "elements": []
+          }
+        ]
+      },
+      {
+        "id": "ctsec014",
+        "elType": "container",
+        "isInner": true,
+        "isLocked": false,
+        "settings": {
+          "css_classes": "tl-contact-panel"
+        },
+        "elements": [
+          {
+            "id": "ctsec015",
+            "elType": "widget",
+            "isInner": false,
+            "isLocked": false,
+            "widgetType": "heading",
+            "settings": {
+              "title": "Send a message",
+              "header_size": "h2",
+              "size": "xl",
+              "css_classes": "tl-subheading"
+            },
+            "elements": []
+          },
+          {
+            "id": "ctsec016",
+            "elType": "widget",
+            "isInner": false,
+            "isLocked": false,
+            "widgetType": "text-editor",
+            "settings": {
+              "editor": "<p class='tl-muted'>Use the form below and include your website URL if you already have one.</p>"
+            },
+            "elements": []
+          },
+          {
+            "id": "ctsec017",
+            "elType": "widget",
+            "isInner": false,
+            "isLocked": false,
+            "widgetType": "shortcode",
+            "settings": {
+              "shortcode": "[contact-form-7 id='__CF7_ID__']"
+            },
+            "elements": []
+          }
+        ]
+      }
+    ]
+  }
+]

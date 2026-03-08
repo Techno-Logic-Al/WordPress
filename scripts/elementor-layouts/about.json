@@ -1,0 +1,202 @@
+[
+  {
+    "id": "absec001",
+    "elType": "container",
+    "isInner": false,
+    "isLocked": false,
+    "settings": {
+      "content_width": "full",
+      "css_classes": "tl-section tl-section--tight tl-shell"
+    },
+    "elements": [
+      {
+        "id": "absec002",
+        "elType": "widget",
+        "isInner": false,
+        "isLocked": false,
+        "widgetType": "html",
+        "settings": {
+          "html": "<p class='tl-kicker'>About</p>"
+        },
+        "elements": []
+      },
+      {
+        "id": "absec003",
+        "elType": "widget",
+        "isInner": false,
+        "isLocked": false,
+        "widgetType": "heading",
+        "settings": {
+          "title": "I help businesses turn unclear websites into high-performing digital assets.",
+          "header_size": "h1",
+          "size": "xxl",
+          "css_classes": "tl-heading"
+        },
+        "elements": []
+      },
+      {
+        "id": "absec005",
+        "elType": "widget",
+        "isInner": false,
+        "isLocked": false,
+        "widgetType": "html",
+        "settings": {
+          "html": "<figure class='tl-about-portrait'><img src='/wp-content/themes/small-business-theme/assets/media/about-founder-ceo.png' alt='Alastair Grandison, founder of Techno-Logic-Al Web Studio'></figure>"
+        },
+        "elements": []
+      },
+      {
+        "id": "absec004",
+        "elType": "widget",
+        "isInner": false,
+        "isLocked": false,
+        "widgetType": "text-editor",
+        "settings": {
+          "editor": "<p class='tl-lead'>I am Alastair Grandison, founder of Techno-Logic-Al Web Studio.<br>My approach combines strategic messaging, modern layout systems,<br>and solid WordPress engineering.</p>"
+        },
+        "elements": []
+      }
+    ]
+  },
+  {
+    "id": "absec010",
+    "elType": "container",
+    "isInner": false,
+    "isLocked": false,
+    "settings": {
+      "content_width": "full",
+      "css_classes": "tl-section tl-section--alt tl-shell tl-split"
+    },
+    "elements": [
+      {
+        "id": "absec011",
+        "elType": "container",
+        "isInner": true,
+        "isLocked": false,
+        "settings": {
+          "content_width": "full"
+        },
+        "elements": [
+          {
+            "id": "absec012",
+            "elType": "widget",
+            "isInner": false,
+            "isLocked": false,
+            "widgetType": "heading",
+            "settings": {
+              "title": "How projects are delivered",
+              "header_size": "h2",
+              "size": "xl",
+              "css_classes": "tl-subheading"
+            },
+            "elements": []
+          },
+          {
+            "id": "absec013",
+            "elType": "widget",
+            "isInner": false,
+            "isLocked": false,
+            "widgetType": "html",
+            "settings": {
+              "html": "<ol class='tl-timeline'><li><strong>Discover</strong>Audience, offer, goals, and conversion objectives are defined clearly.</li><li><strong>Structure</strong>Page architecture, section hierarchy, and CTA rhythm are planned before visual styling.</li><li><strong>Build</strong>Pages are implemented in WordPress + Elementor with reusable patterns and custom styling.</li><li><strong>Refine</strong>Accessibility, performance, and SEO checks are completed before handover.</li></ol>"
+            },
+            "elements": []
+          }
+        ]
+      },
+      {
+        "id": "absec014",
+        "elType": "container",
+        "isInner": true,
+        "isLocked": false,
+        "settings": {
+          "content_width": "full"
+        },
+        "elements": [
+          {
+            "id": "absec015",
+            "elType": "widget",
+            "isInner": false,
+            "isLocked": false,
+            "widgetType": "heading",
+            "settings": {
+              "title": "Principles",
+              "header_size": "h2",
+              "size": "xl",
+              "css_classes": "tl-subheading"
+            },
+            "elements": []
+          },
+          {
+            "id": "absec016",
+            "elType": "container",
+            "isInner": true,
+            "isLocked": false,
+            "settings": {
+              "content_width": "full",
+              "css_classes": "tl-cards"
+            },
+            "elements": [
+              {
+                "id": "absec017",
+                "elType": "widget",
+                "isInner": false,
+                "isLocked": false,
+                "widgetType": "html",
+                "settings": {
+                  "html": "<article class='tl-card'><h3>Clarity first</h3><p>Every page answers what you do, who you help, and what action the visitor should take next.</p></article>"
+                },
+                "elements": []
+              },
+              {
+                "id": "absec018",
+                "elType": "widget",
+                "isInner": false,
+                "isLocked": false,
+                "widgetType": "html",
+                "settings": {
+                  "html": "<article class='tl-card'><h3>Creative with purpose</h3><p>Visual style is used to support trust and differentiation, not distract from the message.</p></article>"
+                },
+                "elements": []
+              },
+              {
+                "id": "absec019",
+                "elType": "widget",
+                "isInner": false,
+                "isLocked": false,
+                "widgetType": "html",
+                "settings": {
+                  "html": "<article class='tl-card'><h3>Maintainable systems</h3><p>Content updates stay straightforward for non-technical users after launch.</p></article>"
+                },
+                "elements": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "absec020",
+    "elType": "container",
+    "isInner": false,
+    "isLocked": false,
+    "settings": {
+      "content_width": "full",
+      "css_classes": "tl-band"
+    },
+    "elements": [
+      {
+        "id": "absec021",
+        "elType": "widget",
+        "isInner": false,
+        "isLocked": false,
+        "widgetType": "html",
+        "settings": {
+          "html": "<div class='tl-band__inner'><p><strong>Want this level of structure on your own site?</strong> I can scope a practical roadmap and timeline.</p><a class='tl-btn tl-btn--ghost' href='/contact/'>Discuss your project</a></div>"
+        },
+        "elements": []
+      }
+    ]
+  }
+]

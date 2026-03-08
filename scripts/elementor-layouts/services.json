@@ -1,0 +1,130 @@
+[
+  {
+    "id": "svsec001",
+    "elType": "container",
+    "isInner": false,
+    "isLocked": false,
+    "settings": {
+      "content_width": "full",
+      "css_classes": "tl-section tl-section--tight tl-shell"
+    },
+    "elements": [
+      {
+        "id": "svsec002",
+        "elType": "widget",
+        "isInner": false,
+        "isLocked": false,
+        "widgetType": "html",
+        "settings": {
+          "html": "<p class='tl-kicker'>Services</p>"
+        },
+        "elements": []
+      },
+      {
+        "id": "svsec003",
+        "elType": "widget",
+        "isInner": false,
+        "isLocked": false,
+        "widgetType": "heading",
+        "settings": {
+          "title": "Flexible website services for ambitious small businesses.",
+          "header_size": "h1",
+          "size": "xxl",
+          "css_classes": "tl-heading"
+        },
+        "elements": []
+      },
+      {
+        "id": "svsec004",
+        "elType": "widget",
+        "isInner": false,
+        "isLocked": false,
+        "widgetType": "text-editor",
+        "settings": {
+          "editor": "<p class='tl-lead'>Choose a focused engagement or combine services into a full build-and-growth package.</p>"
+        },
+        "elements": []
+      }
+    ]
+  },
+  {
+    "id": "svsec010",
+    "elType": "container",
+    "isInner": false,
+    "isLocked": false,
+    "settings": {
+      "content_width": "full",
+      "css_classes": "tl-section tl-section--alt tl-shell"
+    },
+    "elements": [
+      {
+        "id": "svsec011",
+        "elType": "container",
+        "isInner": true,
+        "isLocked": false,
+        "settings": {
+          "content_width": "full",
+          "css_classes": "tl-service-grid"
+        },
+        "elements": [
+          {
+            "id": "svsec012",
+            "elType": "widget",
+            "isInner": false,
+            "isLocked": false,
+            "widgetType": "html",
+            "settings": {
+              "html": "<article class='tl-service-card'><h3>Website Design + Build</h3><p>Custom brochure or portfolio websites with responsive layouts and clean Elementor editing.</p><ul><li>Information architecture and wireframe logic</li><li>Brand-aligned visual system and components</li><li>Mobile, tablet, and desktop optimisation</li></ul></article>"
+            },
+            "elements": []
+          },
+          {
+            "id": "svsec013",
+            "elType": "widget",
+            "isInner": false,
+            "isLocked": false,
+            "widgetType": "html",
+            "settings": {
+              "html": "<article class='tl-service-card'><h3>SEO Foundation Setup</h3><p>Technical and on-page essentials configured for visibility and clean indexing.</p><ul><li>Metadata templates and heading hierarchy checks</li><li>Schema markup and social sharing metadata</li><li>Sitemap and crawl-friendly permalink setup</li></ul></article>"
+            },
+            "elements": []
+          },
+          {
+            "id": "svsec014",
+            "elType": "widget",
+            "isInner": false,
+            "isLocked": false,
+            "widgetType": "html",
+            "settings": {
+              "html": "<article class='tl-service-card'><h3>Support + Optimisation</h3><p>Post-launch improvements to conversion flow, performance, and content quality.</p><ul><li>Landing page refinement and CTA testing</li><li>Content and feature updates</li><li>Technical troubleshooting and QA</li></ul></article>"
+            },
+            "elements": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "svsec020",
+    "elType": "container",
+    "isInner": false,
+    "isLocked": false,
+    "settings": {
+      "content_width": "full",
+      "css_classes": "tl-band"
+    },
+    "elements": [
+      {
+        "id": "svsec021",
+        "elType": "widget",
+        "isInner": false,
+        "isLocked": false,
+        "widgetType": "html",
+        "settings": {
+          "html": "<div class='tl-band__inner'><p><strong>Need a quote tailored to your goals?</strong> Share your scope and timeline and I will outline the best route.</p><a class='tl-btn' href='/contact/'>Request a quote</a></div>"
+        },
+        "elements": []
+      }
+    ]
+  }
+]

@@ -1,0 +1,28 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Node / tooling
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# WordPress runtime content
+wp-content/plugins/
+wp-content/uploads/
+wp-content/cache/
+wp-content/upgrade/
+wp-content/backups/
+
+# Env files
+.env
+.env.*
+
+# Local scratch / exports
+_tmp*
+_*.html
+wp-content/themes/small-business-theme/site-export.sql
+wp-content/themes/small-business-theme/uploads-export.tar.gz
