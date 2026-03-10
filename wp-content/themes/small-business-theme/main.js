@@ -292,7 +292,7 @@
   body.append(orbField);
 
   const tiltTargets = document.querySelectorAll(
-    ".tl-card, .tl-service-card, .project-card, .tl-contact-panel, .tl-stat"
+    ".tl-card, .tl-service-card, .project-card, .tl-stat"
   );
 
   tiltTargets.forEach((card, index) => {
